@@ -252,56 +252,6 @@ The project recognizes log information such as `LOGIN`, `HTTP_REQUEST`,
 and `CONNECTION` events together with statuses such as `SUCCESS`,
 `FAILED`, and `BLOCKED`.
 
-## Dynamic Programming Module
-
-The Dynamic Programming menu demonstrates several DAA concepts using
-cybersecurity scenarios:
-
-1.  **0/1 Knapsack** --- chooses the optimal set of alerts under a
-    limited analyst time budget.
-2.  **Greedy vs DP** --- compares greedy alert selection with the exact
-    DP solution.
-3.  **LCS** --- compares event sequences with predefined attack
-    playbooks.
-4.  **Matrix Chain Multiplication** --- finds an efficient
-    correlation/join order.
-5.  **Optimal BST** --- creates an efficient lookup structure for
-    frequently accessed IPs.
-6.  **Bellman-Ford & Floyd-Warshall** --- analyzes attack paths between
-    hosts.
-7.  **Held-Karp TSP** --- determines an efficient order for
-    investigating alerts.
-
-## Dijkstra Module
-
-The Dijkstra module constructs a host graph from the logs and calculates
-shortest attack paths.
-
-Edge effort is modeled from event status:
-
--   `SUCCESS` → cost 1
--   `FAILED` → cost 3
--   `BLOCKED` → cost 5
-
-It also compares heap-based Dijkstra, array-based Dijkstra, and
-Bellman-Ford, and ranks host exposure from flagged attackers.
-
-## Huffman Compression
-
-The Huffman module demonstrates lossless compression of log data. It
-reports information such as:
-
--   Original size
--   Compressed payload size
--   Compression ratio
--   Average code length
--   Entropy lower bound
--   Encode/decode time
--   Lossless verification
-
-It can also compare compression strategies and test stress/adversarial
-inputs.
-
 ## Running Tests
 
 On Windows:
@@ -362,4 +312,3 @@ Learning (PBL)** project.
 
 ------------------------------------------------------------------------
 
-If you find this project useful, consider giving the repository a ⭐.
